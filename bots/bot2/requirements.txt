@@ -1,0 +1,5 @@
+# Зависимости бота bot2. Раскомментируйте нужные пакеты и запустите
+# `python update_requirements.py` в корне BotHub.
+#
+# requests>=2.31
+# pytz>=2024.1

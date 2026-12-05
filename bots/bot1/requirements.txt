@@ -1,0 +1,6 @@
+# Зависимости бота bot1. Раскомментируйте нужные пакеты и запустите
+# `python update_requirements.py` в корне BotHub — они попадут в корневой
+# requirements.txt (у всех ботов одно общее Python-окружение).
+#
+# aiogram>=3.4
+# requests>=2.31

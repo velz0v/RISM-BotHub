@@ -1,0 +1,6 @@
+# Ручные зависимости (правьте свободно): добавляйте свои пакеты ниже.
+
+# ==== BotHub: auto-collected dependencies (BEGIN - do not edit) ====
+# sources: bots/bot1/requirements.txt, bots/bot2/requirements.txt
+# (автоматических зависимостей не найдено)
+# ==== BotHub: auto-collected dependencies (END - do not edit) ====

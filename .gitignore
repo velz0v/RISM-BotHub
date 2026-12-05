@@ -1,0 +1,6 @@
+# Служебные файлы BotHub
+logs/
+bots/*/logs/
+bots/*/files/
+__pycache__/
+*.pyc
